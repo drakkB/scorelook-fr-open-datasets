@@ -1,0 +1,157 @@
+{
+  "profile": "tabular-data-package",
+  "name": "scorelook-fr-open-datasets",
+  "title": "ScoreLook.fr French Women's Fashion & Noble Materials Open Datasets (2026)",
+  "description": "Audited product-sheet transparency and brand landscape datasets for French women's fashion (real leather, suede, silk, cashmere, virgin wool). Published under CC BY 4.0.",
+  "version": "2026.12",
+  "homepage": "https://scorelook.fr/etude/fiches-vetements-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ScoreLook — Étude fiches vêtements 2026",
+      "path": "https://scorelook.fr/etude/fiches-vetements-2026"
+    },
+    {
+      "title": "ScoreLook — Paysage des marques 2026",
+      "path": "https://scorelook.fr/etude/paysage-marques-2026"
+    }
+  ],
+  "resources": [
+    {
+      "name": "fiches-vetements-2026",
+      "path": "data/fiches-vetements-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "famille",
+            "type": "string"
+          },
+          {
+            "name": "fiche",
+            "type": "string"
+          },
+          {
+            "name": "marque",
+            "type": "string"
+          },
+          {
+            "name": "modele",
+            "type": "string"
+          },
+          {
+            "name": "variante",
+            "type": "string"
+          },
+          {
+            "name": "etat",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "prix_observe",
+            "type": "string"
+          },
+          {
+            "name": "devise",
+            "type": "string"
+          },
+          {
+            "name": "prix_date",
+            "type": "string"
+          },
+          {
+            "name": "champ",
+            "type": "string"
+          },
+          {
+            "name": "valeur",
+            "type": "string"
+          },
+          {
+            "name": "statut",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "section",
+            "type": "string"
+          },
+          {
+            "name": "consulte_le",
+            "type": "string"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "paysage-marques-2026",
+      "path": "data/paysage-marques-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "famille",
+            "type": "string"
+          },
+          {
+            "name": "marque",
+            "type": "string"
+          },
+          {
+            "name": "fiches",
+            "type": "string"
+          },
+          {
+            "name": "prix_min_eur",
+            "type": "string"
+          },
+          {
+            "name": "prix_median_eur",
+            "type": "string"
+          },
+          {
+            "name": "prix_max_eur",
+            "type": "string"
+          },
+          {
+            "name": "infos_renseignees_pct",
+            "type": "string"
+          },
+          {
+            "name": "releve_du",
+            "type": "string"
+          },
+          {
+            "name": "releve_au",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
